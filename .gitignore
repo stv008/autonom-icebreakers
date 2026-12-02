@@ -11,3 +11,6 @@ content/SOURCES.private.md
 
 # Internal working documents (decisions, change log, reviews, release notes): local only
 internal/
+
+# iCloud / Finder duplicate copies ("file (1).ext")
+* (1).*
